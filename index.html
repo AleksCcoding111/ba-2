@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Before / After Landing Page</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    background: #f0f2f5;
+  }
+  .container {
+    display: flex;
+    gap: 20px;
+  }
+  .half {
+    width: 350px;
+    border: 2px solid #ddd;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  .half h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  .mockup {
+    border-radius: 12px;
+    padding: 15px;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Before styles */
+  .before .mockup {
+    background: linear-gradient(135deg, #ffb3b3, #ff9999);
+    color: #333;
+  }
+  .before .mockup h3 {
+    font-size: 20px;
+    margin: 0;
+  }
+  .before .mockup p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .before .mockup button {
+    padding: 8px 20px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    background: #aaa;
+    color: white;
+    cursor: pointer;
+  }
+
+  /* After styles */
+  .after .mockup {
+    background: linear-gradient(135deg, #99ffcc, #66ff99);
+    color: #333;
+  }
+  .after .mockup h1 {
+    font-size: 22px;
+    margin: 0;
+  }
+  .after .mockup p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .after .mockup button {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <!-- Before -->
+    <div class="half before">
+      <h2>Before ❌</h2>
+      <div class="mockup">
+        <h3>Welcome to Our Service</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <button>Click Here</button>
+      </div>
+    </div>
+
+    <!-- After -->
+    <div class="half after">
+      <h2>After ✅</h2>
+      <div class="mockup">
+        <h1>High-Converting Landing Page</h1>
+        <p>Designed to generate leads and increase client requests.</p>
+        <button>Request a Demo</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
